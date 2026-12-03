@@ -144,3 +144,19 @@ Added by Social 2026-11-17 to replace the CC BY-SA woodlouse spider in the Dec 8
 | File | Species | Source | Credit line |
 |---|---|---|---|
 | `woodlouse_spider_ccby.jpg` | Woodlouse Spider (Dysdera crocata), front view showing fangs | [obs](https://www.inaturalist.org/observations/18483525) (photo 28265174) | Photo: David Anderson, CC BY |
+
+## Late winter / early spring (added by Social 2026-12-02)
+
+license_code, attribution and taxon read from api.inaturalist.org/v1/observations/<id> at download time; all research grade, US, CC0 or CC BY only (Legal 2026-11-16).
+
+| File | Species | Source | Credit line |
+|---|---|---|---|
+| `lone_star_tick.jpg` | Lone Star Tick, adult female (Amblyomma americanum), on a stick | [obs](https://www.inaturalist.org/observations/347609994) (photo 633827626) | none (CC0) |
+| `termite_swarmers.jpg` | Light Southern Subterranean Termite, winged swarmers (Reticulitermes hageni) | [obs](https://www.inaturalist.org/observations/162749525) (photo 281430691) | Photo: JD Flores, CC BY |
+| `bald_faced_hornet_nest.jpg` | Bald-faced Hornet nest under house eaves (Dolichovespula maculata) | [obs](https://www.inaturalist.org/observations/133697162) (photo 227769571) | Photo: Ghostomelon, CC BY |
+| `carpenter_bee.jpg` | Eastern Carpenter Bee (Xylocopa virginica), in flight at flowers | [obs](https://www.inaturalist.org/observations/91880691) (photo 152047475) | none (CC0) |
+| `tent_caterpillar_eggs.jpg` | Eastern Tent Caterpillar egg mass on a twig, winter (Malacosoma americana); a hand holds the twig | [obs](https://www.inaturalist.org/observations/63908945) (photo 102695970) | none (CC0) |
+| `fire_ant_mound.jpg` | Red Imported Fire Ant mound in grass (Solenopsis invicta) | [obs](https://www.inaturalist.org/observations/246395822) (photo 439864559) | none (CC0) |
+| `mud_dauber_nest.jpg` | Yellow-legged Mud Dauber nest under eaves (Sceliphron caementarium) | [obs](https://www.inaturalist.org/observations/55275974) (photo 88006334) | Photo: stephen, CC BY |
+| `western_conifer_seed_bug.jpg` | Western Conifer Seed Bug (Leptoglossus occidentalis), on wood | [obs](https://www.inaturalist.org/observations/70217236) (photo 114103412) | Photo: Gavin Slater, CC BY |
+| `american_dog_tick.jpg` | American Dog Tick pair on a grass blade (Dermacentor variabilis); small file (566 px) | [obs](https://www.inaturalist.org/observations/10681619) (photo 14913911) | Photo: aarongunnar, CC BY |
